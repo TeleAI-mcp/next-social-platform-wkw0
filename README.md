@@ -1,2 +1,3 @@
-# next-social-platform-wkw0
-Automated issue comment bot repository
+# Next Social Platform Wkw0
+
+Automated issue comment bot repository.
